@@ -1,16 +1,83 @@
-# React + Vite
+# 🚀 ObamaTech - Vitrine Digital em React
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## 📖 Sobre o Projeto
 
-Currently, two official plugins are available:
+O **ObamaTech** é uma aplicação web desenvolvida com **ReactJS** que simula uma vitrine digital de produtos voltados para tecnologia, como cursos online e ebooks. O projeto foi criado com fins educacionais para praticar conceitos fundamentais do desenvolvimento front-end moderno.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+A aplicação utiliza componentes reutilizáveis, passagem de propriedades (props), renderização dinâmica de dados com `map()` e manipulação de eventos, seguindo boas práticas de organização de código em React.
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🛠️ Tecnologias Utilizadas
 
-## Expanding the ESLint configuration
+* ReactJS
+* JavaScript (ES6+)
+* HTML5
+* CSS3
+* Vite
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## ✨ Funcionalidades
+
+* Exibição dinâmica de produtos
+* Componentes reutilizáveis
+* Renderização de listas com `map()`
+* Formatação de preços em Real (R$)
+* Botão de compra com evento `onClick`
+* Layout responsivo
+* Organização modular dos arquivos
+
+---
+
+## 📂 Estrutura do Projeto
+
+```text
+src
+│
+├── Components
+│   ├── Navbar
+│   ├── BannerPrincipal
+│   ├── CardProduto
+│   └── Rodape
+│
+├── App.jsx
+├── main.jsx
+└── index.css
+```
+
+---
+
+## ▶️ Como Executar o Projeto
+
+### Instalar dependências
+
+```bash
+npm install
+```
+
+### Iniciar o servidor de desenvolvimento
+
+```bash
+npm run dev
+```
+
+
+---
+
+## 🎯 Objetivos de Aprendizagem
+
+Este projeto foi desenvolvido para praticar:
+
+* Criação de componentes React
+* Utilização de props
+* Renderização dinâmica de conteúdo
+* Manipulação de eventos
+* Organização de aplicações React
+* Estruturação de interfaces modernas
+
+---
+
+## 👨‍💻 Autor
+
+Projeto desenvolvido por **Luiz Daniel** como prática de desenvolvimento web utilizando ReactJS.
